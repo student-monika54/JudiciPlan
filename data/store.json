@@ -1,0 +1,267 @@
+{
+  "files": [
+    {
+      "fileId": "FILE-1778086213736",
+      "originalName": "dummy_court_judgment.pdf",
+      "storedPath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086213736-dummy_court_judgment.pdf",
+      "fileUrl": "/uploads/FILE-1778086213736-dummy_court_judgment.pdf",
+      "uploadedAt": "2026-05-06T16:50:13.745Z"
+    },
+    {
+      "fileId": "FILE-1778086295806",
+      "originalName": "Astrava_Idea_Submission (1).pdf",
+      "storedPath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086295806-Astrava_Idea_Submission__1_.pdf",
+      "fileUrl": "/uploads/FILE-1778086295806-Astrava_Idea_Submission__1_.pdf",
+      "uploadedAt": "2026-05-06T16:51:35.817Z"
+    },
+    {
+      "fileId": "FILE-1778086313616",
+      "originalName": "cardono (2).pdf",
+      "storedPath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086313616-cardono__2_.pdf",
+      "fileUrl": "/uploads/FILE-1778086313616-cardono__2_.pdf",
+      "uploadedAt": "2026-05-06T16:51:53.631Z"
+    },
+    {
+      "fileId": "FILE-1778086351961",
+      "originalName": "sheleads  ppt.pdf",
+      "storedPath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086351961-sheleads__ppt.pdf",
+      "fileUrl": "/uploads/FILE-1778086351961-sheleads__ppt.pdf",
+      "uploadedAt": "2026-05-06T16:52:31.975Z"
+    },
+    {
+      "fileId": "FILE-1778169382422",
+      "originalName": "court_judgement.pdf",
+      "storedPath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_bhart(zip)\\AI_For_Bharat\\uploads\\FILE-1778169382422-court_judgement.pdf",
+      "fileUrl": "/uploads/FILE-1778169382422-court_judgement.pdf",
+      "uploadedAt": "2026-05-07T15:56:22.435Z"
+    },
+    {
+      "fileId": "FILE-1778169452549",
+      "originalName": "court_judgement.pdf",
+      "storedPath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_bhart(zip)\\AI_For_Bharat\\uploads\\FILE-1778169452549-court_judgement.pdf",
+      "fileUrl": "/uploads/FILE-1778169452549-court_judgement.pdf",
+      "uploadedAt": "2026-05-07T15:57:32.561Z"
+    },
+    {
+      "fileId": "FILE-1778169980330",
+      "originalName": "court_judgement.pdf",
+      "storedPath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_bhart(zip)\\AI_For_Bharat\\uploads\\FILE-1778169980330-court_judgement.pdf",
+      "fileUrl": "/uploads/FILE-1778169980330-court_judgement.pdf",
+      "uploadedAt": "2026-05-07T16:06:20.343Z"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CASE-1778086216164",
+      "fileId": "FILE-1778086213736",
+      "fileName": "dummy_court_judgment.pdf",
+      "filePath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086213736-dummy_court_judgment.pdf",
+      "fileUrl": "/uploads/FILE-1778086213736-dummy_court_judgment.pdf",
+      "extractedText": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order: 12 Jan 2026\nThe respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.\nIf aggrieved by this order, the petitioner may file appeal within 30 days.",
+      "caseTitle": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "parties": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "orderDate": "12 Jan 2026",
+      "deadlines": "2026-05-20",
+      "responsibleDepartment": "Municipal Department",
+      "actionPlan": {
+        "action": "File Appealdo it within 2 days ",
+        "actionType": "Appeal",
+        "department": "Municipal Department",
+        "deadline": "2026-05-20",
+        "priority": "Medium",
+        "confidence": 95,
+        "sourceText": "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.",
+        "status": "Upcoming"
+      },
+      "directives": [
+        "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days."
+      ],
+      "verificationStatus": "approved",
+      "workflowStatus": "Upcoming",
+      "updatedAt": "2026-05-06T16:50:16.164Z",
+      "verifiedAt": "2026-05-06T16:51:05.555Z"
+    },
+    {
+      "id": "CASE-1778086296062",
+      "fileId": "FILE-1778086295806",
+      "fileName": "Astrava_Idea_Submission (1).pdf",
+      "filePath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086295806-Astrava_Idea_Submission__1_.pdf",
+      "fileUrl": "/uploads/FILE-1778086295806-Astrava_Idea_Submission__1_.pdf",
+      "extractedText": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order: 12 Jan 2026\nThe respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.\nIf aggrieved by this order, the petitioner may file appeal within 30 days.",
+      "caseTitle": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "parties": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "orderDate": "12 Jan 2026",
+      "deadlines": "2026-05-20",
+      "responsibleDepartment": "Municipal Department",
+      "actionPlan": {
+        "action": "File Appeal",
+        "actionType": "Appeal",
+        "department": "Municipal Department",
+        "deadline": "2026-05-20",
+        "priority": "Medium",
+        "confidence": 95,
+        "sourceText": "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.",
+        "status": "Upcoming"
+      },
+      "directives": [
+        "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days."
+      ],
+      "verificationStatus": "rejected",
+      "workflowStatus": "Upcoming",
+      "updatedAt": "2026-05-06T16:51:36.062Z",
+      "verifiedAt": "2026-05-06T16:51:39.861Z"
+    },
+    {
+      "id": "CASE-1778086313891",
+      "fileId": "FILE-1778086313616",
+      "fileName": "cardono (2).pdf",
+      "filePath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086313616-cardono__2_.pdf",
+      "fileUrl": "/uploads/FILE-1778086313616-cardono__2_.pdf",
+      "extractedText": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order: 12 Jan 2026\nThe respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.\nIf aggrieved by this order, the petitioner may file appeal within 30 days.",
+      "caseTitle": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "parties": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "orderDate": "12 Jan 2026",
+      "deadlines": "2026-05-20",
+      "responsibleDepartment": "Municipal Department",
+      "actionPlan": {
+        "action": "File Appealwrong",
+        "actionType": "Appeal",
+        "department": "Municipal Department",
+        "deadline": "2026-05-20",
+        "priority": "Medium",
+        "confidence": 95,
+        "sourceText": "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.",
+        "status": "Upcoming"
+      },
+      "directives": [
+        "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days."
+      ],
+      "verificationStatus": "approved",
+      "workflowStatus": "Upcoming",
+      "updatedAt": "2026-05-06T16:51:53.891Z",
+      "verifiedAt": "2026-05-06T16:52:08.030Z"
+    },
+    {
+      "id": "CASE-1778086352263",
+      "fileId": "FILE-1778086351961",
+      "fileName": "sheleads  ppt.pdf",
+      "filePath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_For_Bharat\\uploads\\FILE-1778086351961-sheleads__ppt.pdf",
+      "fileUrl": "/uploads/FILE-1778086351961-sheleads__ppt.pdf",
+      "extractedText": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date: 03 Mar 2026\nThe Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.\nThe State shall ensure compliance within 2 weeks from today.",
+      "caseTitle": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date",
+      "parties": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date",
+      "orderDate": "03 Mar 2026",
+      "deadlines": "2026-05-11",
+      "responsibleDepartment": "Police Department",
+      "actionPlan": {
+        "action": "Complete Compliance",
+        "actionType": "Compliance",
+        "department": "Police Department",
+        "deadline": "2026-05-11",
+        "priority": "High",
+        "confidence": 95,
+        "sourceText": "The Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.",
+        "status": "Upcoming"
+      },
+      "directives": [
+        "The Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.",
+        "The State shall ensure compliance within 2 weeks from today."
+      ],
+      "verificationStatus": "pending",
+      "workflowStatus": "Upcoming",
+      "updatedAt": "2026-05-06T16:52:32.263Z"
+    },
+    {
+      "id": "CASE-1778169388277",
+      "fileId": "FILE-1778169382422",
+      "fileName": "court_judgement.pdf",
+      "filePath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_bhart(zip)\\AI_For_Bharat\\uploads\\FILE-1778169382422-court_judgement.pdf",
+      "fileUrl": "/uploads/FILE-1778169382422-court_judgement.pdf",
+      "extractedText": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date: 03 Mar 2026\nThe Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.\nThe State shall ensure compliance within 2 weeks from today.",
+      "caseTitle": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date",
+      "parties": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date",
+      "orderDate": "03 Mar 2026",
+      "deadlines": "2026-05-12",
+      "responsibleDepartment": "Police Department",
+      "actionPlan": {
+        "action": "Complete Compliance",
+        "actionType": "Compliance",
+        "department": "Police Department",
+        "deadline": "2026-05-12",
+        "priority": "High",
+        "confidence": 95,
+        "sourceText": "The Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.",
+        "status": "Upcoming"
+      },
+      "directives": [
+        "The Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.",
+        "The State shall ensure compliance within 2 weeks from today."
+      ],
+      "verificationStatus": "approved",
+      "workflowStatus": "Upcoming",
+      "updatedAt": "2026-05-07T15:56:28.277Z",
+      "verifiedAt": "2026-05-07T15:56:46.233Z"
+    },
+    {
+      "id": "CASE-1778169453088",
+      "fileId": "FILE-1778169452549",
+      "fileName": "court_judgement.pdf",
+      "filePath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_bhart(zip)\\AI_For_Bharat\\uploads\\FILE-1778169452549-court_judgement.pdf",
+      "fileUrl": "/uploads/FILE-1778169452549-court_judgement.pdf",
+      "extractedText": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order: 12 Jan 2026\nThe respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.\nIf aggrieved by this order, the petitioner may file appeal within 30 days.",
+      "caseTitle": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "parties": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 112 of 2026\nMunicipal Corporation of Bengaluru vs Asha Sharma\nDate of Order",
+      "orderDate": "12 Jan 2026",
+      "deadlines": "2026-05-21",
+      "responsibleDepartment": "Municipal Department",
+      "actionPlan": {
+        "action": "File Appeal",
+        "actionType": "Appeal",
+        "department": "Municipal Department",
+        "deadline": "2026-05-21",
+        "priority": "Medium",
+        "confidence": 95,
+        "sourceText": "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days.",
+        "status": "Upcoming"
+      },
+      "directives": [
+        "The respondent authority is directed to clear the blocked drainage and submit a compliance report within 14 days."
+      ],
+      "verificationStatus": "approved",
+      "workflowStatus": "Upcoming",
+      "updatedAt": "2026-05-07T15:57:33.088Z",
+      "verifiedAt": "2026-05-07T15:57:42.720Z"
+    },
+    {
+      "id": "CASE-1778169980707",
+      "fileId": "FILE-1778169980330",
+      "fileName": "court_judgement.pdf",
+      "filePath": "C:\\Users\\monik\\OneDrive\\Documents\\OneDrive\\Desktop\\AI_bhart(zip)\\AI_For_Bharat\\uploads\\FILE-1778169980330-court_judgement.pdf",
+      "fileUrl": "/uploads/FILE-1778169980330-court_judgement.pdf",
+      "extractedText": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date: 03 Mar 2026\nThe Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.\nThe State shall ensure compliance within 2 weeks from today.",
+      "caseTitle": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date",
+      "parties": "IN THE HIGH COURT OF KARNATAKA\nWrit Petition No. 332 of 2026\nState of Karnataka vs Ravi Kumar\nOrder Date",
+      "orderDate": "03 Mar 2026",
+      "deadlines": "2026-05-12",
+      "responsibleDepartment": "Police Department",
+      "actionPlan": {
+        "action": "Complete Compliance",
+        "actionType": "Compliance",
+        "department": "Police Department",
+        "deadline": "2026-05-12",
+        "priority": "High",
+        "confidence": 95,
+        "sourceText": "The Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.",
+        "status": "Upcoming"
+      },
+      "directives": [
+        "The Superintendent of Police is hereby ordered to complete inquiry and file status affidavit within 5 days.",
+        "The State shall ensure compliance within 2 weeks from today."
+      ],
+      "verificationStatus": "approved",
+      "workflowStatus": "Upcoming",
+      "updatedAt": "2026-05-07T16:06:20.707Z",
+      "verifiedAt": "2026-05-07T16:06:45.522Z"
+    }
+  ]
+}
